@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Nova Digital Media | Digital &amp; Web Services</title>
+  <meta name="description" content="Contact Nova Digital Media about Meta Ads, custom websites, Google Business Profile support, graphic design, and video editing." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nova Digital Media" />
+  <meta property="og:title" content="Contact Nova Digital Media | Digital &amp; Web Services" />
+  <meta property="og:description" content="Contact Nova Digital Media about Meta Ads, custom websites, Google Business Profile support, graphic design, and video editing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img class="brand-logo" src="images/Nova%20Digital%20Media%20Logo.png" alt="Nova Digital Media logo" />
+        <span class="brand-name">Nova Digital Media</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <span aria-hidden="true">◐</span><span class="theme-label">Dark mode</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary header-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </header>
+
+<main>
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <div class="badge">Let's Grow Together</div>
+      <h1>Get in <span class="gradient-text">Touch</span></h1>
+      <p>Choose a monthly package or tell us about your website, Google Business Profile, or marketing goals.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:1rem;">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-bottom:1.25rem;">Send an Inquiry</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" class="form-control" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="clientPhone">WhatsApp / Phone Number</label>
+              <input type="tel" id="clientPhone" class="form-control" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="businessName">Business Name</label>
+              <input type="text" id="businessName" class="form-control" placeholder="e.g. Royal Salon, ABC Academy" required />
+            </div>
+            <div class="form-group">
+              <label for="packageSelect">Select a Package or Service</label>
+              <select id="packageSelect" class="form-control">
+                <optgroup label="Monthly Packages">
+                  <option value="Starter (₹3,000/mo)">Starter (₹3,000/mo)</option>
+                  <option value="Growth (₹6,000/mo)">Growth (₹6,000/mo)</option>
+                  <option value="Pro Automation (₹9,000/mo)">Pro Automation (₹9,000/mo)</option>
+                  <option value="Custom Plan">Custom Plan</option>
+                </optgroup>
+                <optgroup label="Custom Services">
+                  <option value="Website Development (custom quote)">Website Development (custom quote)</option>
+                  <option value="Google Business Profile (custom quote)">Google Business Profile (custom quote)</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="clientMessage">Tell Us About Your Goal</label>
+              <textarea id="clientMessage" class="form-control" placeholder="Tell us about your website, Google profile, local leads, reels, or design needs..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+          </form>
+          <div class="form-success" id="formSuccess"></div>
+        </div>
+
+        <div class="card" style="display:flex;flex-direction:column;justify-content:center;gap:1.5rem;">
+          <div>
+            <h3>Direct Contact</h3>
+            <p>Reach out anytime during business hours for quick onboarding.</p>
+          </div>
+          <div>
+            <strong>WhatsApp / Call:</strong>
+            <p><a href="tel:+917745036055">Call +91 77450 36055</a> or <a href="https://wa.me/917745036055">message us on WhatsApp</a></p>
+          </div>
+          <div>
+            <strong>Email:</strong>
+            <p>hello@bytenovamedia.com</p>
+          </div>
+          <div>
+            <strong>Instagram:</strong>
+            <p>@bytenovamedia</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.8rem;">
+            <img class="brand-logo" src="images/Nova%20Digital%20Media%20Logo.png" alt="Nova Digital Media logo" />
+            <span class="brand-name">Nova Digital Media</span>
+          </a>
+          <p style="color:var(--muted);font-size:0.92rem;">Meta Ads, custom websites, Google Business Profile support, graphic design, and short-form video for growing brands.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="packages.html">Monthly Packages</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Process & Contact</h4>
+          <ul>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="contact.html">Book a Free Call</a></li>
+            <li>WhatsApp: <a href="https://wa.me/917745036055">+91 77450 36055</a></li>
+            <li>Email: hello@bytenovamedia.com</li>
+            <li><a href="https://share.google/CFOIPkFXAJXmClFl4" target="_blank" rel="noopener noreferrer">Google Business Profile</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Nova Digital Media. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

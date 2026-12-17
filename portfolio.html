@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Portfolio | Nova Digital Media</title>
+  <meta name="description" content="Browse graphic design, advertising, and video editing samples from Nova Digital Media's creative portfolio." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nova Digital Media" />
+  <meta property="og:title" content="Creative Portfolio | Nova Digital Media" />
+  <meta property="og:description" content="Browse graphic design, advertising, and video editing samples from Nova Digital Media's creative portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img class="brand-logo" src="images/Nova%20Digital%20Media%20Logo.png" alt="Nova Digital Media logo" />
+        <span class="brand-name">Nova Digital Media</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <span aria-hidden="true">◐</span><span class="theme-label">Dark mode</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary header-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </header>
+
+<main>
+  <section class="hero" style="padding-bottom:2rem;">
+    <div class="container">
+      <div class="badge">Our Creative Work</div>
+      <h1>Featured <span class="gradient-text">Portfolio</span></h1>
+      <p>Explore graphic design work for school admissions, events, and public-awareness campaigns, alongside a video editing sample.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:1rem;">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="ads">Meta Ads</button>
+        <button class="filter-btn" data-filter="design">Graphic Design</button>
+        <button class="filter-btn" data-filter="video">Video Editing</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="card portfolio-item meta-ads-item" data-category="ads" data-label="Meta Ads" data-title="Meta Ads Campaign Results" data-desc="Full-screen capture of the Meta Ads campaign summary and its performance details." role="button" tabindex="0" aria-haspopup="dialog" aria-controls="portfolioImageViewer" aria-label="View the full Meta Ads screenshot">
+          <div class="portfolio-image-wrap meta-ads-frame">
+            <img class="portfolio-media portfolio-image" src="images/meta-ads-full-screenshot.png" alt="Full Meta Ads Manager screenshot showing campaign summary and performance details" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-cat">Meta Ads</span>
+            <h3>Campaign Performance</h3>
+            <p>Select to view the complete Ads Manager screenshot.</p>
+          </div>
+        </div>
+
+        <div class="card portfolio-item" data-category="design" data-label="School Admissions" data-title="Anandsagar Public School — Admissions 2027–28" data-desc="Admissions campaign artwork for Anandsagar Public School, Tasgaon, promoting the 2027–28 academic year." role="button" tabindex="0" aria-haspopup="dialog" aria-controls="portfolioImageViewer" aria-label="View the full Anandsagar admissions artwork">
+          <div class="portfolio-image-wrap">
+            <img class="portfolio-media portfolio-image" src="images/16bdecember-2.jpg" alt="Anandsagar Public School admissions open for 2027–28" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">School Admissions</span>
+              <h2 class="portfolio-overlay-title">Anandsagar Public School<br />Admissions 2027–28</h2>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <p>Admissions campaign artwork for the 2027–28 academic year.</p>
+          </div>
+        </div>
+
+        <div class="card portfolio-item" data-category="design" data-label="Event Invitation" data-title="Anandsagar Public School — Annual Day Invitation" data-desc="Annual Day invitation artwork for Anandsagar Public School & Junior College, Tasgaon." role="button" tabindex="0" aria-haspopup="dialog" aria-controls="portfolioImageViewer" aria-label="View the full Anandsagar Annual Day invitation">
+          <div class="portfolio-image-wrap">
+            <img class="portfolio-media portfolio-image" src="images/Aspsinvitecard.jpg" alt="Anandsagar Public School and Junior College Annual Day invitation" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Event Invitation</span>
+              <h2 class="portfolio-overlay-title">Anandsagar Annual Day</h2>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <p>Invitation design for the school’s annual celebration.</p>
+          </div>
+        </div>
+
+        <div class="card portfolio-item" data-category="design" data-label="Public Awareness" data-title="Armed Forces Flag Day Creative" data-desc="Public-awareness graphic recognizing Armed Forces Flag Day on 7 December." role="button" tabindex="0" aria-haspopup="dialog" aria-controls="portfolioImageViewer" aria-label="View the full Armed Forces Flag Day artwork">
+          <div class="portfolio-image-wrap">
+            <img class="portfolio-media portfolio-image" src="images/FLAGDAY-4.jpg" alt="Armed Forces Flag Day public-awareness design" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Public Awareness</span>
+              <h2 class="portfolio-overlay-title">Armed Forces Flag Day</h2>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <p>A public-awareness creative honoring the guardians of our skies, seas, and borders.</p>
+          </div>
+        </div>
+
+        <div class="card portfolio-item" data-category="design" data-label="Public Awareness" data-title="National Pollution Control Day Creative" data-desc="Marathi-language public-awareness artwork for National Pollution Control Day." role="button" tabindex="0" aria-haspopup="dialog" aria-controls="portfolioImageViewer" aria-label="View the full National Pollution Control Day artwork">
+          <div class="portfolio-image-wrap">
+            <img class="portfolio-media portfolio-image" src="images/december-2.jpg" alt="Marathi National Pollution Control Day public-awareness design" loading="lazy" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-cat">Public Awareness</span>
+              <h2 class="portfolio-overlay-title">National Pollution Control Day</h2>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <p>Marathi-language artwork encouraging awareness of pollution control.</p>
+          </div>
+        </div>
+
+        <div class="card portfolio-item portfolio-video-item" data-category="video" data-label="Video Editing" data-title="Uploaded Video Sample" data-desc="A video uploaded to the Nova Digital Media portfolio." data-result="Watch the video using the player controls.">
+          <video class="portfolio-media" controls preload="metadata" playsinline>
+            <source src="video/WhatsApp%20Video%202026-12-17%20at%204.40.53%20PM.mp4" type="video/mp4" />
+            Your browser does not support embedded videos.
+          </video>
+          <div class="portfolio-body">
+            <span class="portfolio-cat">Video Editing</span>
+            <h3>Video Editing Sample</h3>
+            <p>Watch the uploaded video directly in the player.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="image-viewer" id="portfolioImageViewer" role="dialog" aria-modal="true" aria-label="Full-size portfolio image" aria-hidden="true">
+    <button class="image-viewer-close" id="portfolioImageViewerClose" type="button" aria-label="Close full-size image">&times;</button>
+    <img class="image-viewer-image" src="images/meta-ads-full-screenshot.png" alt="Full Meta Ads Manager screenshot showing campaign summary and performance details" />
+  </div>
+</main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.8rem;">
+            <img class="brand-logo" src="images/Nova%20Digital%20Media%20Logo.png" alt="Nova Digital Media logo" />
+            <span class="brand-name">Nova Digital Media</span>
+          </a>
+          <p style="color:var(--muted);font-size:0.92rem;">Meta Ads, custom websites, Google Business Profile support, graphic design, and short-form video for growing brands.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="packages.html">Monthly Packages</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Process & Contact</h4>
+          <ul>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="contact.html">Book a Free Call</a></li>
+            <li>WhatsApp: <a href="https://wa.me/917745036055">+91 77450 36055</a></li>
+            <li>Email: hello@bytenovamedia.com</li>
+            <li><a href="https://share.google/CFOIPkFXAJXmClFl4" target="_blank" rel="noopener noreferrer">Google Business Profile</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Nova Digital Media. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
